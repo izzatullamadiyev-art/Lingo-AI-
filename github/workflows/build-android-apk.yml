@@ -1,4 +1,3 @@
-Bu fayl ichiga mobil ilovani avtomatik tayyorlaydigan kodni joylashtiramiz. Pastdagi maydonga mana buni nusxalab qo‘ying va keyin tepadagi o‘zgarishlarni saqlash tugmasini bosib, ishga tushiring.
 name: Build Android APK
 
 on:
